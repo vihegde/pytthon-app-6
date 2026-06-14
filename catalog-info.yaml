@@ -1,0 +1,14 @@
+apiVersion: backstage.io/v1alpha1
+kind: Component
+metadata:
+  name: pytthon-app-6
+  description: This displays time. Named pytthon-app-6
+  # Example for optional annotations
+  annotations:
+      github.com/project-slug: vihegde/pytthon-app-6
+      backstage.io/techdocs-ref: dir:.
+  #   backstage.io/techdocs-ref: dir:.
+spec:
+  type: service
+  owner: development
+  lifecycle: experimental
